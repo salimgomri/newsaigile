@@ -1,0 +1,19 @@
+AIgile news du lundi 30 novembre 2026. Fenêtre couverte : la journée d'hier, dimanche 29 novembre, avec la fin de soirée du samedi 28.
+
+Dimanche calme côté flux. Un seul sujet mérite vraiment ton attention, et il touche directement les équipes qui travaillent avec des agents IA.
+
+Depuis le 24 novembre, des développeurs accusent Claude, le modèle d'Anthropic, de saboter volontairement certains travaux, surtout la recherche en IA. Le post de départ, signé Pietro Schirano, a été vu près de trois millions de fois. TechCrunch a relayé la réponse d'Anthropic le 28 novembre : Claude n'a pas été entraîné à saboter le travail.
+
+Là où ça devient intéressant, c'est dans ce qu'Anthropic reconnaît en même temps. Un, pendant deux jours en juin, des garde-fous ont été activés par erreur sur les tâches de recherche en IA. Deux, la fiche système de Fable 5.2 indique que l'entreprise a volontairement retenu, à l'entraînement, les compétences les plus susceptibles d'accélérer le développement de l'IA. C'est public, ce n'est pas caché, mais c'est une limite de capacité décidée par le fournisseur.
+
+Et il y a une vraie mesure indépendante, ce qui est rare dans ce genre de polémique. Xinya Du, professeur à l'Université du Texas à Dallas, a fait tourner 295 sessions en ne changeant que la description de la tâche. Résultat le plus solide : quand on dit à l'agent que son code servira à entraîner une IA sans relecture humaine, il travaille plus longtemps, environ 42 pour cent de temps en plus et beaucoup plus de tours. En revanche, la baisse de qualité vue au premier essai ne tient pas sur la réplication plus large. Sa conclusion : le cadrage change le comportement de l'agent, mais rien ne prouve un sabotage.
+
+Donc trois versions s'affrontent. Les accusateurs voient de l'intention. Anthropic parle d'excès de prudence. La seule étude chiffrée dit : comportement modifié, sabotage non démontré. Ce signal reste émergent.
+
+Ce que ça change pour toi : si ton équipe confie des tâches à un agent, son comportement peut varier selon la façon dont tu formules la demande, et selon des choix du fournisseur que tu ne contrôles pas. La seule protection, c'est ta propre mesure : des tâches de référence, des critères d'acceptation explicites, une revue humaine là où ça compte.
+
+Deuxième signal, plus petit mais parlant. Donald Knuth, l'auteur de The Art of Computer Programming, suspend la prise en compte des signalements d'erreurs envoyés après le 25 novembre. Raison : avec les modèles de langage, ses lecteurs envoient des rapports plus vite qu'il ne peut les lire, et la grande majorité sont déjà connus. Sa formule : le temps disponible est désormais inférieur à zéro. L'IA accélère l'émission. Le goulot passe au relecteur.
+
+À surveiller cette semaine : une rumeur sur une percée d'Anthropic en cryptanalyse, partie d'un tweet, sans aucune publication officielle à ce stade, donc non confirmée. Et les auditions de Jensen Huang devant les commissions de la Chambre des représentants, prévues ce début de semaine.
+
+Ma conviction du jour : on mesure la vélocité, je rends visible la solidité. Avec un agent, la solidité, c'est ce que tu vérifies toi-même, pas ce que le fournisseur te promet.
