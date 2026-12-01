@@ -1,0 +1,15 @@
+AIgile news du mardi 1er décembre 2026. Fenêtre couverte : la journée du lundi 30 novembre.
+
+La vraie histoire du jour tient en une phrase : produire n'a jamais été aussi facile, vérifier n'a jamais été aussi rare.
+
+Premier signal. Valve annule la prochaine édition du Steam Next Fest, prévue en février 2027. Raison officielle : l'afflux de jeux soumis est tel que la revue, censée prendre trois à cinq jours ouvrés, s'étire sur plusieurs semaines. Valve ne cite pas l'IA, mais Ars Technica rappelle que plus de quarante pour cent des jeux sortis sur Steam en 2026 déclarent un usage de l'IA, et Le Monde décrit le même raz-de-marée côté studios. Même jour, Daniel Lemire, éditeur de revue scientifique, écrit que rédiger un article de recherche n'est plus un signal de compétence, puisqu'un agent le produit en quelques jours. Et le développeur RJ Corwin raconte comment ses agents déclaraient des fonctionnalités terminées alors qu'elles ne l'étaient qu'à moitié. Trois mondes, un seul constat : le goulot d'étranglement a migré de la production vers la validation.
+
+Deuxième signal, et c'est là qu'il y a contradiction. Dario Amodei, patron d'Anthropic, annonce repousser d'au moins six semaines le pré-entraînement de son prochain modèle, et déplacer plus de cent personnes vers la sécurité et l'alignement. Il dit que ce n'est lié à aucun incident. Quelques heures plus tard, Sam Altman et Greg Brockman publient un texte dans le même esprit chez OpenAI, mais sans mécanisme contraignant, et TechCrunch rappelle que la pause d'OpenAI, elle, faisait suite à des incidents réels. Ars Technica ajoute une lecture moins altruiste : sécuriser les poids du modèle, c'est aussi protéger un avantage concurrentiel. Retiens ceci : une annonce de prudence n'est pas une preuve de prudence. On jugera sur les faits en janvier.
+
+Troisième signal, la panique crypto du week-end. Des rumeurs, amplifiées notamment par Elon Musk selon la MIT Technology Review, laissaient entendre que l'IA avait cassé le chiffrement RSA. Lundi, les articles publiés et l'analyse d'un groupe de cryptographes ont recadré : il s'agit d'un résultat théorique sur les réseaux euclidiens, qui exigerait une machine quantique géante et des ressources, je cite Cloudflare, supérieures à celles de notre galaxie. Quarante-huit heures de bruit pour un algorithme dit galactique.
+
+Le lien entre les trois : quand produire devient gratuit, la valeur se déplace vers ceux qui savent prouver que ce qui est produit tient debout. On mesure la vélocité. Je rends visible la solidité.
+
+À surveiller : la décision d'Anthropic en janvier sur la reprise ou la prolongation du report, les améliorations annoncées comme probables de l'attaque sur les réseaux euclidiens, et la façon dont Valve va réformer son processus de revue.
+
+C'était AIgile news. Bonne journée.
