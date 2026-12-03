@@ -1,0 +1,25 @@
+Bonjour, c'est la veille AIgile du jeudi trois décembre deux mille vingt-six. Fenêtre couverte : la journée d'hier, mercredi deux décembre.
+
+Aujourd'hui, la vraie histoire, c'est la software factory. L'usine à logiciel pilotée par des agents. Tout le monde en parle, et personne ne dit la même chose.
+
+D'un côté, Amazon Web Services publie Strands Factory, une architecture open source pour confier à des agents le tri des tickets, la reproduction des bugs, les correctifs et la revue de code. InfoQ le note : aucun chiffre de résultat, et le projet est présenté comme expérimental.
+
+De l'autre, hier sur TechCrunch, le patron de Sonar, Tariq Shaukat, dit l'inverse. Générer du code est devenu facile. Le vérifier sur un vrai code base reste dur. Et ajouter des agents pour contrôler d'autres agents ne règle pas le problème. Il parle d'usines "tamisées" : on automatise selon le niveau de risque, pas partout. Attention, Sonar vend des outils de vérification. Son discours sert aussi son business.
+
+Troisième voix, Kent Beck, à la QCon de San Francisco, rapporté par InfoQ le premier décembre. Pour lui, l'IA livre des fonctionnalités en brûlant les options futures du produit. Une seule personne peut aujourd'hui créer en quelques jours l'enlisement qui demandait autrefois une équipe entière pendant des années.
+
+Et sur Hacker News, hier, le billet de Steve Yegge sur son usine d'agents enfin "rodée" a déclenché plus de deux cents commentaires. Un commentateur résume : les software factories sont la dernière incarnation du cycle en cascade, elles supposent qu'on peut tout spécifier d'avance. C'est une opinion, pas une étude. Mais elle tape juste.
+
+Qualification : tendance confirmée côté discours, plusieurs voix indépendantes convergent sur un point, générer est facile, vérifier est le vrai travail. Côté impact mesuré, rien n'est démontré.
+
+Deuxième signal, plus faible. OpenAI publie sa propre étude : les requêtes vers ses modèles les plus puissants, par utilisateur professionnel, ont été multipliées par trois virgule cinq entre avril et novembre. C'est une donnée maison, sans taille d'échantillon publiée. La veille, Gary Marcus affirmait que le marché réellement rentable de l'IA générative reste faible, sans chiffres à l'appui. Usage et rentabilité ne sont pas la même chose. Les deux peuvent être vrais.
+
+Troisième signal : depuis hier, l'AI Act impose un marquage invisible des contenus générés par IA destinés aux clients européens, rapporte Le Monde. Le même jour, Instagram retire des recommandations les contenus réalistes générés par IA non déclarés, et Mistral publie des outils de détection. Trois acteurs, même direction. Le lien entre la loi et la décision d'Instagram n'est pas établi.
+
+Enfin, un événement à noter pour les DSI : OpenAI renonce à couper l'accès de Cursor, devenu Grok Build, après un nouvel accord avec SpaceX. Ton outil de développement dépend d'un contrat entre deux géants. C'est un risque fournisseur, pas un détail.
+
+Ma conviction du jour : une usine qui produit plus vite que l'équipe ne sait vérifier ne livre pas de la valeur, elle livre de la dette. On mesure la vélocité. Je rends visible la solidité.
+
+À surveiller : les premiers chiffres indépendants sur ces software factories, et les lignes directrices européennes sur le marquage des contenus.
+
+C'était la veille AIgile. Bonne journée.
