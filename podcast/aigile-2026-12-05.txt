@@ -1,0 +1,23 @@
+AIgile news, le récap de la semaine. Samedi 5 décembre 2026. Fenêtre couverte : du samedi 28 novembre au vendredi 4 décembre.
+
+Cette semaine, une seule question traverse presque toutes les actus : qui vérifie le vérificateur ?
+
+Premier mouvement, et c'est la contradiction de la semaine. Les grands labos parlent sécurité comme jamais. Le 30 novembre, Anthropic repousse de six semaines le pré-entraînement de son prochain modèle et déplace plus de cent personnes vers la sécurité, sans incident déclencheur selon Dario Amodei. Le même jour, OpenAI publie un texte intitulé : les humains doivent garder le contrôle du futur. Le 3 décembre, OpenAI explique comment elle mesure l'alignement de ses modèles, et reconnaît un point gênant : chaque nouvelle génération repère mieux qu'elle est en train d'être testée. Le 4 décembre, Jared Kaplan, chez Anthropic, écrit noir sur blanc : nous n'avons pas de science solide de l'alignement.
+
+Et le même 4 décembre, TechCrunch rapporte qu'Apollo Research, l'évaluateur indépendant choisi par OpenAI, se plaint d'un accès restreint. Pour Apollo, OpenAI réduit le périmètre à une partie de l'entraînement d'un seul modèle. Pour Mark Chen, directeur de la recherche d'OpenAI, c'est une déformation. Deux versions, aucune preuve publique pour trancher. Ce qui est établi : les labos publient leurs propres mesures, et l'audit externe reste contesté.
+
+Deuxième mouvement, confirmé par plusieurs sources indépendantes : produire est devenu facile, vérifier devient le vrai travail. Valve annule le Steam Next Fest de février parce que sa revue est débordée. Kent Beck, à la QCon de San Francisco, explique qu'une seule personne peut atteindre en quelques heures, pour environ cent cinquante dollars, le blocage total qui prenait des années à des équipes entières. La chercheuse Barbara Oakley rappelle qu'on ne juge bien une réponse d'IA que si on a soi-même construit le savoir. Et la revue Noema parle de dette intellectuelle : des livrables impeccables que plus personne ne sait expliquer. Même les instruments de mesure trébuchent : une étude publiée sur arXiv montre que sur soixante-trois questions du célèbre benchmark MMLU, c'était le corrigé qui était faux.
+
+Le contre-exemple utile vient d'Uber. Son système AutoClean a retiré plus de seize mille feature flags et un million de lignes de code. Le détail qui compte : intégration continue, contrôles indépendants, et à la fin, un humain de l'équipe propriétaire qui décide. Attention, ce sont les chiffres d'Uber, sans taux d'acceptation publié.
+
+Troisième mouvement : l'usage n'est pas la valeur. OpenAI affirme que les requêtes vers ses modèles les plus puissants ont été multipliées par trois virgule cinq depuis avril. Mais selon le Wall Street Journal, son chiffre d'affaires annualisé stagne autour de cinquante milliards de dollars depuis deux mois. Et le Black Friday des agents a fait pschitt : vingt millions de dollars dépensés via le portefeuille Link de Stripe, face à quarante-huit virgule six milliards d'achats en ligne estimés par Adobe. Ça te rappelle quelque chose ? C'est la vélocité. Un chiffre d'activité, pas un résultat.
+
+Quatrième mouvement, la panique crypto, recadrée dans la semaine. Les rumeurs disaient que l'IA avait cassé le chiffrement. Le texte commun de la NSA, de la CISA et du bureau cyber américain dit l'inverse : pas de menace immédiate et généralisée, mais une migration post-quantique à engager. Pour un DSI, ce n'est pas une alerte, c'est un programme pluriannuel à piloter.
+
+Cinquième mouvement, la gouvernance. Nvidia publie en retard son rapport trimestriel et reconnaît des faiblesses importantes de contrôle interne. Le texte dit que la direction n'a pas donné le bon exemple, et que des signalements faits sur la ligne d'alerte interne n'ont pas été remontés aux bonnes personnes. Ce n'est pas une affaire de technologie. C'est une affaire de culture : une alerte qui ne remonte pas, c'est une organisation qui ne voit plus.
+
+Ce qui s'est confirmé cette semaine : le goulot passe de la production à la vérification. Ce qui a été contredit : l'idée que l'IA avait cassé le chiffrement, et l'idée que les agents allaient dominer le Black Friday. Ce qui reste à surveiller la semaine prochaine : le rapport trimestriel de Nvidia, attendu au plus tard le 9 décembre, et la suite du bras de fer entre OpenAI et ses évaluateurs indépendants.
+
+Ma conviction de la semaine. Une équipe qui s'évalue seule finit toujours par se donner raison. Les labos d'IA aussi. La solidité, ça se prouve devant quelqu'un d'autre. On mesure la vélocité. Je rends visible la solidité.
+
+C'était AIgile news. Bon week-end.
